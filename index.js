@@ -1,6 +1,7 @@
 import { registerRootComponent } from 'expo';
+import 'react-native-reanimated';
 
-import App from './App';
+import App from './App_3';
 
 // registerRootComponent calls AppRegistry.registerComponent('main', () => App);
 // It also ensures that whether you load the app in Expo Go or in a native build,
